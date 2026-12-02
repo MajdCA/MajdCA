@@ -24,7 +24,7 @@ I build AI systems and get business teams using them. At **ASE – Advanced Slop
 ## Education
 
 - **B.Sc. Information Technology Engineering** (in progress) · University of Parma · 2023 – present
-- **Information Technology studies** (IoT, mobile, web) · ISET Bizerte, Tunisia · 2021 – 2023 · left in my final year to start engineering in Parma
+- **Information Technology studies** (IoT, mobile, web) · ISET Bizerte, Tunisia · 2021 – 2023
 
 ## Languages
 
