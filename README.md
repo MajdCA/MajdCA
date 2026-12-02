@@ -1,12 +1,30 @@
-# 👋 Hi, I'm Majd Saidani
+# Majd Saidani
 
-- 💻 **Tech Enthusiast**: With a strong foundation in computer technologies, I specialize in web, mobile, and IoT development, driven by a passion for building impactful solutions.
-- 🌱 **Current Learning Path**: Expanding expertise in web fundamentals (HTML5, CSS3, JavaScript) and C programming, with an interest in deepening my knowledge in software architecture and scalable applications.
-- 🔧 **Core Skills**: Proficient in HTML, CSS, JavaScript, PHP, and C, alongside hands-on experience with hardware platforms like Arduino, ESP32, and Raspberry Pi. Also skilled in mobile development with Flutter and Kotlin.
-- 🎯 **Career Goals**: Focused on advancing in software engineering, particularly in roles that blend innovation and technical rigor. I aim to contribute to projects that solve real-world challenges and push the boundaries of technology.
-- 📫 **Connect with Me on LinkedIn**: [Majd Saidani](https://www.linkedin.com/in/majd-saidani-828940236/)
+**AI Engineer · Agentic Workflows · Full-Stack & IoT Development**
 
-<!---
-MajdCA/MajdCA is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Parma, Italy · [majdsaidani.prodev@gmail.com](mailto:majdsaidani.prodev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/majd-saidani-828940236/) · [Website](https://majdsaidani.wordpress.com)
+
+I build AI systems and get business teams using them. At **ASE – Advanced Slope Engineering** I ship production features on **Geo-Atlas**, a real-time geotechnical monitoring platform, and build Claude-based agents that sales, marketing and operations use every day. I also lead international business development in the MENA region, in four languages.
+
+## What I work on
+
+- **AI & agents:** a hybrid assistant combining RAG over technical documents (local LLMs with Ollama) with an action module that runs platform commands from chat; Claude agents with custom skills, MCP connectors and browser automation for prospecting, CRM quotes, data retrieval and marketing content.
+- **Full-stack:** PHP, JavaScript, Vue.js, MySQL and REST APIs on a production monitoring platform that collects data from field dataloggers and sensors.
+- **IoT & embedded:** ESP32, STM32, Arduino and Raspberry Pi projects with MQTT and Node-RED, from sensor wiring up to dashboards.
+
+> Most of my professional work is company code and is not public. The repositories here are university and personal projects.
+
+## Tech
+
+`Python` `PHP` `JavaScript` `Vue.js` `C/C++` `Dart/Flutter` `Kotlin` `MySQL` `Firebase` `Django` `Node.js` `Linux`
+`Claude` `MCP` `RAG` `Ollama` `OpenCV` `TensorFlow`
+`ESP32` `STM32` `Arduino` `Raspberry Pi` `MQTT` `Node-RED`
+
+## Education
+
+- **B.Sc. Information Technology Engineering** (in progress) · University of Parma · 2023 – present
+- **Bachelor's in Information Technology** (IoT, mobile, web) · ISET Bizerte, Tunisia · 2021 – 2024
+
+## Languages
+
+Arabic (native) · English (C1) · French (B2) · Italian (B2)
